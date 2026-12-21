@@ -1,0 +1,16 @@
+{
+  "connect": 3,
+  "control": 5,
+  "recovery": 2,
+  "status": 30,
+  "read": 15,
+  "write": 90,
+  "workflow": 115,
+  "normal": 120,
+  "solver": 120,
+  "solve": 155,
+  "tool": 165,
+  "host": 180,
+  "socket_idle": 30,
+  "socket_send": 15
+}

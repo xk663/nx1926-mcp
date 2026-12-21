@@ -1,0 +1,11 @@
+* -text
+*.zip binary
+*.prt binary
+*.png binary
+*.pdf binary
+*.cs whitespace=cr-at-eol,blank-at-eol,blank-at-eof
+*.py whitespace=cr-at-eol,blank-at-eol,blank-at-eof
+*.ps1 whitespace=cr-at-eol,blank-at-eol,blank-at-eof
+*.md whitespace=cr-at-eol,blank-at-eol,blank-at-eof
+*.json whitespace=cr-at-eol,blank-at-eol,blank-at-eof
+*.lock whitespace=cr-at-eol,blank-at-eol,blank-at-eof
